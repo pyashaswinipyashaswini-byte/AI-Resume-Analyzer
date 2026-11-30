@@ -1,0 +1,9 @@
+# Virtual environment (never commit installed packages to Git)
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment variables / API keys (never commit secrets!)
+.env

@@ -1,0 +1,4 @@
+# Core libraries for AI-Resume-Analyzer
+pypdf>=7.0.0
+numpy>=2.0.0
+streamlit>=1.40.0

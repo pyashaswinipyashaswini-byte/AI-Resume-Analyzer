@@ -1,0 +1,66 @@
+[
+  {
+    "id": "job-01",
+    "title": "Junior Python Data Developer",
+    "company": "DataPulse Analytics",
+    "location": "Remote",
+    "level": "Entry / Junior",
+    "description": "Build automated data pipelines and interactive analytics dashboards using Python, NumPy, pandas, SQL, and Streamlit. Collaborate with analysts using Git and REST APIs."
+  },
+  {
+    "id": "job-02",
+    "title": "Backend Python Engineer",
+    "company": "CloudBridge Systems",
+    "location": "Hybrid",
+    "level": "Mid-Level",
+    "description": "Design and maintain scalable REST APIs and microservices with Python, FastAPI, PostgreSQL, Docker, and Git. Experience with Linux and CI/CD pipelines is required."
+  },
+  {
+    "id": "job-03",
+    "title": "Machine Learning Engineer",
+    "company": "Visionary AI Labs",
+    "location": "Remote",
+    "level": "Mid-Level",
+    "description": "Develop and evaluate predictive machine learning and NLP models using Python, NumPy, pandas, scikit-learn, and PyTorch. Deploy model APIs using Docker and AWS."
+  },
+  {
+    "id": "job-04",
+    "title": "Data Analyst",
+    "company": "BrightMetrics Corp",
+    "location": "On-site",
+    "level": "Entry / Junior",
+    "description": "Analyze business datasets and create executive reports using SQL, Excel, Power BI, and Python. Strong foundation in data analysis and data visualization."
+  },
+  {
+    "id": "job-05",
+    "title": "Frontend React Developer",
+    "company": "PixelCraft Studio",
+    "location": "Remote",
+    "level": "Junior / Mid",
+    "description": "Build responsive user interfaces using React, TypeScript, JavaScript, HTML, and CSS. Collaborate with UI/UX designers in Figma and manage code with Git."
+  },
+  {
+    "id": "job-06",
+    "title": "Full-Stack JavaScript Engineer",
+    "company": "WebFlow Innovations",
+    "location": "Hybrid",
+    "level": "Mid-Level",
+    "description": "Develop end-to-end web applications using React, Node.js, TypeScript, MongoDB, and REST APIs. Deploy containerized services with Docker and GitHub."
+  },
+  {
+    "id": "job-07",
+    "title": "DevOps & Cloud Engineer",
+    "company": "InfraScale Tech",
+    "location": "Remote",
+    "level": "Mid / Senior",
+    "description": "Automate cloud infrastructure and CI/CD pipelines across AWS, Docker, Kubernetes, and Linux. Write automation scripts in Python and manage version control with Git."
+  },
+  {
+    "id": "job-08",
+    "title": "NLP & Document AI Specialist",
+    "company": "DocuSense AI",
+    "location": "Remote",
+    "level": "Mid-Level",
+    "description": "Build automated PDF text extraction, NLP classification, and document search pipelines using Python, NumPy, scikit-learn, Deep Learning, and FastAPI."
+  }
+]
